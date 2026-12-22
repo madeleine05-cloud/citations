@@ -1,0 +1,64 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: "Segoe UI", sans-serif;
+    color: white;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+}
+
+h1 {
+    font-size: 48px;
+    animation: descendre 0.8s ease;
+}
+
+#resultat {
+    max-width: 600px;
+    padding: 30px;
+    font-size: 26px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+#btn {
+    margin-top: 30px;
+    padding: 14px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #0f172a;
+    background: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+#btn:active {
+    transform: scale(0.95);
+}
+
+.apparaitre {
+    animation: apparaitre 0.6s ease;
+}
+
+@keyframes apparaitre {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes descendre {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
